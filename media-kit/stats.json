@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T18:58:19.856Z",
+  "syncedAt": "2026-12-09T21:34:50.686Z",
   "monthlyViews": 8873,
   "platforms": {
     "youtube": {
@@ -16,7 +16,7 @@
       "url": "https://www.youtube.com/@mazenclips",
       "metric": "subscribers",
       "channelId": "UC_E0yKfC8I5MEjGsjKob-UQ",
-      "value": 99
+      "value": 98
     },
     "twitch": {
       "label": "Twitch",
@@ -30,7 +30,7 @@
       "handle": "@mazen.dahroug",
       "url": "https://www.tiktok.com/@mazen.dahroug",
       "metric": "followers",
-      "value": 1731,
+      "value": 1729,
       "likes": 15400,
       "videos": 70
     },
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@md3doym",
       "metric": "followers",
       "value": 147,
-      "likes": 6902,
+      "likes": 6904,
       "videos": 76
     },
     "instagram": {
