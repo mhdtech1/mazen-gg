@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T15:21:50.782Z",
+  "syncedAt": "2026-12-30T14:39:27.960Z",
   "monthlyViews": 8873,
   "platforms": {
     "youtube": {
@@ -30,7 +30,7 @@
       "handle": "@mazen.dahroug",
       "url": "https://www.tiktok.com/@mazen.dahroug",
       "metric": "followers",
-      "value": 1727,
+      "value": 1729,
       "likes": 15500,
       "videos": 72
     },
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@md3doym",
       "metric": "followers",
       "value": 149,
-      "likes": 6914,
+      "likes": 6912,
       "videos": 76
     },
     "instagram": {
@@ -55,7 +55,7 @@
       "handle": "@mazendahroug",
       "url": "https://x.com/mazendahroug",
       "metric": "followers",
-      "value": 284
+      "value": 285
     }
   }
 }
